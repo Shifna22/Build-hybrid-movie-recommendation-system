@@ -1,0 +1,6 @@
+# Required packages for the movie recommendation application
+streamlit
+pandas
+numpy
+scikit-learn
+scipy
