@@ -21,6 +21,11 @@ user_movie_sparse = csr_matrix(user_movie_matrix.fillna(0).values)
 # Create the Streamlit page
 st.set_page_config(page_title="Movie Recommendation System", page_icon="🎬")
 st.title("🎬 Movie Recommendation System")
+# Display a short project description
+st.markdown(
+    "A Hybrid Recommendation System using Content-Based "
+    "and Collaborative Filtering."
+)
 st.write("Discover movies you might enjoy!")
 
 # Let the user select a movie and enter a user ID
